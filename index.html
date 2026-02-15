@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>goGreen - Kenali Sampahmu Tentukan Tempatnya!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-left">
+            <a href="credits.html">Credits</a>
+        </div>
+        <div class="nav-right">
+            <img src="/img/gogreen.png" alt="goGreen Logo" class="logo-small">
+            <div class="nav-links">
+                <a href="#" onclick="showSection(0); return false;">Home</a>
+                <a href="about.html">About</a>
+                <a href="games.html">Game</a>
+            </div>
+        </div>
+    </nav>
+    <div class="main-container">
+        <div class="section active" id="section-0">
+            <div class="hero">
+                <img src="/img/gogreen.png" alt="goGreen Logo" class="hero-logo">
+                <div class="hero-text">
+                    <h1>Kenali Sampahmu<br>Tentukan Tempatnya!</h1>
+                </div>
+            </div>
+            <div class="problem-section">
+                <div class="problem-header">
+                    Kenapa sampah yang dibuang sembarangan menjadi masalah yang besar?
+                </div>
+                <div class="problem-content">
+                    <div class="trash-image-container">
+                        <img src="/img/trash.png" alt="Trash Bins" class="trash-image">
+                    </div>
+                    <div class="problem-text">
+                        <p>Sampah yang dibuang sembarangan menjadi masalah besar karena jumlahnya terus menumpuk akibat kebiasaan banyak orang yang melakukannya setiap hari, sementara sebagian besar sampah seperti plastik dan styrofoam membutuhkan waktu sangat lama untuk terurai, sehingga sampah lama belum hilang tetapi sampah baru terus bertambah; penumpukan ini dapat menyumbat saluran air dan sungai yang akhirnya menyebabkan banjir, mencemari tanah, air, dan udara, serta merusak ekosistem; selain itu sampah juga menjadi tempat berkembang biaknya kuman, bakteri, dan hewan pembawa penyakit yang membahayakan kesehatan manusia, sehingga dampaknya tidak hanya merusak lingkungan tetapi juga menurunkan kualitas hidup dan menimbulkan kerugian bagi masyarakat secara luas.</p>
+                    </div>
+                    <button class="nav-button down" onclick="nextSection()"></button>
+                </div>
+            </div>
+        </div>
+        <div class="section" id="section-1">
+            <div class="waste-types-section">
+                <div class="waste-types-header">
+                    Kenali jenis-jenis sampah yang ada yok!
+                </div>
+                <div class="waste-types-content">
+                    <div class="organic-section">
+                        <div class="organic-header">SAMPAH ORGANIK</div>
+                        <div class="clearfix"></div>
+                        <div class="organic-content">
+                            <img src="/img/food waste.png" alt="Organic Trash" class="organic-image">
+                            <div class="organic-text">
+                                <p>Sampah organik adalah limbah yang berasal dari sisa makhluk hidup (tumbuhan, hewan, manusia) yang dapat terurai secara alami oleh mikroorganisme (biodegradable) tanpa bahan kimia. Umumnya mudah membusuk, contohnya sisa makanan, kulit buah, sayuran, dedaunan, dan kotoran ternak. Sampah ini bisa diolah menjadi kompos, biogas, atau pakan ternak. Namun, jika sampah tersebut tidak diolah dengan baik, dapat menimbulkan bau tidak sedap, menjadi sarang penyakit, menghasilkan gas metana, dan menyebabkan pencemaran lingkungan.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="anorganic-section">
+                        <div class="anorganic-header">SAMPAH ANORGANIK</div>
+                        <div class="clearfix"></div>
+                        <div class="anorganic-content">
+                            <img src="/img/plastic bottle.png" alt="Plastic Bottle" class="anorganic-image">
+                            <div class="anorganic-text">
+                                <p>Sampah anorganik adalah jenis sampah yang berasal dari bahan non-hayati, produk sintetik, atau hasil proses teknologi pengolahan bahan tambang, yang tidak mudah terurai secara alami oleh mikroorganisme. Sampah ini umumnya bertahan lama di lingkungan, contohnya plastik, logam, kaca, kaleng, dan sterofom. Jika tidak dikelola, sampah anorganik menyebabkan pencemaran tanah dan air. Pengelolaannya sebaiknya menerapkan prinsip 3R (Reduce, Reuse, Recycle) untuk mengurangi penggunaan sekali pakai, menggunakan kembali, atau didaur ulang menjadi produk baru.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="nav-button up" onclick="prevSection()" style="top: 90px;"></button>
+                <button class="nav-button down" onclick="nextSection()" style="bottom: 20px; right: 20px;"></button>
+            </div>
+        </div>
+        <div class="section" id="section-2">
+            <div class="b3-stats-section">
+                <button class="nav-button up" onclick="prevSection()" style="top: 20px; right: 20px; z-index: 20;"></button>
+                <div class="b3-section">
+                    <div class="b3-header">SAMPAH B3</div>
+                    <div class="b3-content">
+                        <img src="/img/battery.png" alt="Battery" class="b3-image">
+                        <div class="b3-text">
+                            <p>Suatu buangan atau limbah yang sifat dan konsentrasinya mengandung zat yang beracun dan berbahaya sehingga secara langsung maupun tidak langsung dapat merusak lingkungan, mengganggu kesehatan, dan mengancam kelangsungan hidup manusia serta organisme lainnya. Jika limbah B3 tersebut tidak terolah dengan baik, dapat menimbulkan masalah seperti risiko kanker, penyakit degeneratif, kerusakan organ, hingga keracunan akut.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="stats-section">
+                    <div class="stats-header">
+                        Statistik jumlah sampah yang terdata (2017-2025)
+                    </div>
+                    <div class="stats-content">
+                        <img src="/img/data.png" alt="Statistics Chart" class="stats-image">
+                        <div class="stats-text">
+                            <p>Menurut data yang didapat dari Katadata Green, Indonesia memproduksi 65-70 juta ton sampah pertahunnya, pada setiap tahunnya, jumlah sampah yang terdata juga lebih meningkat daripada data-data dari tahun-tahun sebelumnya. Oleh karena itu, timbulan sampah yang makin meningkat setiap tahunnya menjadi masalah yang tidak bisa lagi disepelekan bagi sebesar masyarakat Indonesia, dan kalau tidak diolah dengan baik dapat menyebabkan krisis lingkungan hingga pencemaran air, udara dan gangguan kesehatan serius.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="nav-button down" onclick="nextSection()" style="bottom: 20px; right: 20px; z-index: 20;"></button>
+            </div>
+        </div>
+        <div class="section" id="section-3">
+            <div class="solutions-section">
+                <button class="nav-button up" onclick="prevSection()" style="top: 20px; right: 20px; z-index: 20;"></button>
+                <div class="solutions-header">
+                    Lalu, apa yang dapat kita lakukan?
+                </div>
+                <div class="solutions-content">
+                    <div class="rrr-section">
+                        <div class="rrr-title">Menerapkan prinsip 3R</div>
+                        <div class="rrr-content">
+                            <div class="rrr-text">
+                                <p>3R merupakan singkatan dari Reduce, Reuse, Recycle, Replace. Ketiga hal tersebut merupakan cara kita dapat mengikuti untuk mengurangi sampah yang dihasilkan dengan menggunakan pemakain barang sekali pakai (reduce), menggubah sampah plastik menjadi hal yang memiliki nilai ekonomi maupun artistik (recycle), memakai barang yang dapat dipakai berulang kali (reuse).</p>
+                            </div>
+                            <img src="/img/recycle icon.png" alt="Recycle Icon" class="rrr-image">
+                        </div>
+                    </div>
+                    <div class="sorting-section">
+                        <div class="sorting-title">Memilah dan membuang sampah sesuai tempat</div>
+                        <div class="sorting-content">
+                            <div class="sorting-text">
+                                <p>Dibandingkan kita membuang sampah seenaknya, seharusnya kita memilah sampah sesuai dengan golongannya untuk menjadikan sampah tersebut lebih mudah untuk diolah. Golongan sampah dibagi menjadi 3 yaitu: Organik, Anorganik, dan B3 yang mempunyai ciri khasnya masing-masing</p>
+                            </div>
+                            <img src="/img/red bin transparent.png" alt="Green Bin" class="sorting-image">
+                        </div>
+                    </div>
+                </div>
+                <button class="nav-button down" onclick="nextSection()" style="bottom: 20px; right: 20px;"></button>
+            </div>
+        </div>
+        <div class="section" id="section-4">
+            <div class="awareness-section">
+                <button class="nav-button up" onclick="prevSection()" style="top: 20px; right: 20px; z-index: 20;"></button>
+                
+                <div class="awareness-header">
+                    Lalu, apa yang dapat kita lakukan?
+                </div>
+                <div class="awareness-content">
+                    <div class="awareness-text">
+                        <div class="awareness-title">
+                            Membuat poster kesadaran lingkungan<br>(environmental awareness)
+                        </div>
+                        <div class="awareness-description">
+                            <p>Sebagai pelajar, kita dapat membuat poster untuk meningkatkan kesadaran masyarakat tentang tata cara untuk mengelola sampah. Poster tersebut dapat dipajangkan di sekitar lingkungan sekolah maupun diunggah ke sosial media untuk menjangkau lebih banyak orang serta mengedukasikan orang-orang mengenai tidak hanya pentingnya membuang sampah pada tempatnya, namun juga sesuai dengan tempatnya.</p>
+                        </div>
+                    </div>
+                    <img src="/img/social media platforms logo.png" alt="Social Media Platforms" class="awareness-image">
+                </div>
+                <a href="motto.html" class="link-button"></a>
+            </div>
+        </div>
+    </div>
+    <script>
+        let currentSection = 0;
+        const totalSections = 5;
+        function nextSection() {
+            if (currentSection < totalSections - 1) {
+                currentSection++;
+                showSection(currentSection);
+            }
+        }
+        function prevSection() {
+            if (currentSection > 0) {
+                currentSection--;
+                showSection(currentSection);
+            }
+        }
+        function showSection(index) {
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(`section-${index}`).classList.add('active');
+            currentSection = index;
+        }
+        window.addEventListener('wheel', function(e) {
+            e.preventDefault();
+        }, { passive: false });
+        window.addEventListener('touchmove', function(e) {
+            e.preventDefault();
+        }, { passive: false });
+        window.addEventListener('keydown', function(e) {
+            if([32, 33, 34, 35, 36, 37, 38, 39, 40].indexOf(e.keyCode) > -1) {
+                e.preventDefault();
+            }
+        }, false);
+    </script>
+</body>
+</html>

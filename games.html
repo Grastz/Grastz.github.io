@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>goGreen - Game</title>
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-left">
+            <a href="credits.html">Credits</a>
+        </div>
+        <div class="nav-right">
+            <img src="/img/gogreen.png" alt="goGreen Logo" class="logo-small">
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="games.html">Game</a>
+            </div>
+        </div>
+    </nav>
+    <div class="main-container">
+        <div class="screen active" id="screen-0">
+            <div class="game-main">
+                <div class="game-header">
+                    <div class="game-title">Buang sampah ke tempat sampah yang sesuai!</div>
+                </div>
+                <div class="game-subtitle">CARA BERMAIN</div>
+                <div class="game-content">
+                    <div class="trash-items">
+                        <img src="/img/plastic bottle.png" alt="Plastic Bottle" class="trash-item">
+                        <img src="/img/food waste.png" alt="Food Waste" class="trash-item">
+                        <img src="/img/eggshells.png" alt="Eggshells" class="trash-item">
+                        <img src="/img/glass shards.png" alt="Glass Shards" class="trash-item">
+                        <img src="/img/battery.png" alt="Battery" class="trash-item">
+                    </div>
+                    <div class="game-instruction">Sesuaikan sampah dengan tempatnya!</div>
+                    <div class="bins-container">
+                        <img src="/img/red bin transparent.png" alt="Plastic Bin" class="bin">
+                        <img src="/img/blue bin transparent.png" alt="B3 Bin" class="bin">
+                        <img src="/img/green bin transparent.png" alt="Organic Bin" class="bin">
+                    </div>
+                    <button class="start-button" onclick="nextScreen()">Lanjutkan</button>
+                </div>
+            </div>
+        </div>
+        <div class="screen" id="screen-1">
+            <div class="tutorial-screen">
+                <div class="tutorial-header">
+                    <div class="tutorial-title">Buang sampah ke tempat sampah yang sesuai!</div>
+                </div>
+                <div class="tutorial-subtitle">CARA BERMAIN</div>
+                <div class="tutorial-content">
+                    <button class="nav-arrow prev" onclick="prevScreen()">&#8249;</button>
+                    <div class="tutorial-bin-section">
+                        <div class="bin-circle red">
+                            <img src="/img/red bin transparent.png" alt="Plastic Bin" class="tutorial-bin">
+                        </div>
+                        <div class="bin-label">PLASTIC</div>
+                    </div>
+                    <div class="tutorial-info">
+                        <div class="tutorial-info-title">Sampah Anorganik</div>
+                        <div class="tutorial-info-text">
+                            Klik tempat sampah merah berlabel "PLASTIK" untuk sampah-sampah yang menurut Anda adalah jenis sampah plastik!
+                        </div>
+                    </div>
+                    <button class="nav-arrow next" onclick="nextScreen()">&#8250;</button>
+                </div>
+            </div>
+        </div>
+        <div class="screen" id="screen-2">
+            <div class="tutorial-screen">
+                <div class="tutorial-header">
+                    <div class="tutorial-title">Buang sampah ke tempat sampah yang sesuai!</div>
+                </div>
+                <div class="tutorial-subtitle">CARA BERMAIN</div>
+                <div class="tutorial-content">
+                    <button class="nav-arrow prev" onclick="prevScreen()">&#8249;</button>
+                    <div class="tutorial-bin-section">
+                        <div class="bin-circle blue">
+                            <img src="/img/blue bin transparent.png" alt="B3 Bin" class="tutorial-bin">
+                        </div>
+                        <div class="bin-label">B3</div>
+                    </div>
+                    <div class="tutorial-info">
+                        <div class="tutorial-info-title">Sampah B3</div>
+                        <div class="tutorial-info-text">
+                            Klik tempat sampah biru berlabel "B3" untuk sampah-sampah yang menurut Anda adalah jenis sampah yang berbahaya!
+                        </div>
+                    </div>
+                    <button class="nav-arrow next" onclick="nextScreen()">&#8250;</button>
+                </div>
+            </div>
+        </div>
+        <div class="screen" id="screen-3">
+            <div class="tutorial-screen">
+                <div class="tutorial-header">
+                    <div class="tutorial-title">Buang sampah ke tempat sampah yang sesuai!</div>
+                </div>
+                <div class="tutorial-subtitle">CARA BERMAIN</div>
+                <div class="tutorial-content">
+                    <button class="nav-arrow prev" onclick="prevScreen()">&#8249;</button>
+                    <div class="tutorial-bin-section">
+                        <div class="bin-circle green">
+                            <img src="/img/green bin transparent.png" alt="Organic Bin" class="tutorial-bin">
+                        </div>
+                        <div class="bin-label">ORGANIC</div>
+                    </div>
+                    <div class="tutorial-info">
+                        <div class="tutorial-info-title">Sampah Organik</div>
+                        <div class="tutorial-info-text">
+                            Klik tempat sampah hijau berlabel "ORGANIK" untuk sampah-sampah yang menurut Anda adalah jenis sampah organik!
+                        </div>
+                    </div>
+                    <button class="nav-arrow next" onclick="nextScreen()">&#8250;</button>
+                </div>
+            </div>
+        </div>
+        <div class="screen" id="screen-4">
+            <div class="final-screen">
+                <div class="game-header">
+                    <div class="game-title">Buang sampah ke tempat sampah yang sesuai!</div>
+                </div>
+                <div class="game-subtitle">CARA BERMAIN</div>
+                <div class="final-content">
+                    <div class="trash-items">
+                        <img src="/img/plastic bottle.png" alt="Plastic Bottle" class="trash-item">
+                        <img src="/img/food waste.png" alt="Food Waste" class="trash-item">
+                        <img src="/img/eggshells.png" alt="Eggshells" class="trash-item">
+                        <img src="/img/glass shards.png" alt="Glass Shards" class="trash-item">
+                        <img src="/img/battery.png" alt="Battery" class="trash-item">
+                    </div>
+                    <div class="game-instruction">Sesuaikan sampah dengan tempatnya!</div>
+                    <div class="bins-container">
+                        <img src="/img/red bin transparent.png" alt="Plastic Bin" class="bin">
+                        <img src="/img/blue bin transparent.png" alt="B3 Bin" class="bin">
+                        <img src="/img/green bin transparent.png" alt="Organic Bin" class="bin">
+                    </div>
+                    <button class="play-button" onclick="startGame()">Mulai permainan!</button>
+                </div>
+            </div>
+        </div>
+        <div class="screen" id="screen-5">
+            <div class="game-play-screen">
+                <div class="game-header">
+                    <div class="game-title">Buang sampah ke tempat sampah yang sesuai!</div>
+                </div>
+                <div class="game-subtitle"></div>
+                <div class="game-play-content">
+                    <img src="" alt="Trash Item" class="trash-question" id="current-trash">
+                    <div class="question-text">Mana tempat sampah yang sesuai?</div>
+                    <div class="game-bins">
+                        <img src="/img/red bin transparent.png" alt="Plastic Bin" class="game-bin" onclick="checkAnswer('red')" id="bin-red">
+                        <img src="/img/blue bin transparent.png" alt="B3 Bin" class="game-bin" onclick="checkAnswer('blue')" id="bin-blue">
+                        <img src="/img/green bin transparent.png" alt="Organic Bin" class="game-bin" onclick="checkAnswer('green')" id="bin-green">
+                    </div>
+                    <a href="index.html" class="back-button">Balik ke beranda</a>
+                </div>
+            </div>
+        </div>
+        <div class="screen" id="screen-6">
+            <div class="result-screen">
+                <div class="game-header">
+                    <div class="game-title">Buang sampah ke tempat sampah yang sesuai!</div>
+                </div>
+                <div class="game-subtitle"></div>
+                <div class="result-content">
+                    <div class="result-text correct">Benar!</div>
+                    <div class="result-bins">
+                        <img src="/img/red bin transparent.png" alt="Plastic Bin" class="result-bin">
+                        <img src="/img/blue bin transparent.png" alt="B3 Bin" class="result-bin">
+                        <img src="/img/green bin transparent.png" alt="Organic Bin" class="result-bin">
+                    </div>
+                    <button class="result-button" onclick="nextQuestion()">Lanjut!</button>
+                </div>
+            </div>
+        </div>
+        <div class="screen" id="screen-7">
+            <div class="result-screen">
+                <div class="game-header">
+                    <div class="game-title">Buang sampah ke tempat sampah yang sesuai!</div>
+                </div>
+                <div class="game-subtitle"></div>
+                <div class="result-content">
+                    <div class="result-text wrong">Maaf! Jawaban Anda salah!</div>
+                    <div class="result-bins">
+                        <img src="/img/red bin transparent.png" alt="Plastic Bin" class="result-bin">
+                        <img src="/img/blue bin transparent.png" alt="B3 Bin" class="result-bin">
+                        <img src="/img/green bin transparent.png" alt="Organic Bin" class="result-bin">
+                    </div>
+                    <button class="result-button" onclick="tryAgain()">Coba lagi!</button>
+                </div>
+            </div>
+        </div>
+        <div class="screen" id="screen-8">
+            <div class="victory-screen">
+                <div class="victory-overlay"></div>
+                <div class="victory-content">
+                    <div class="victory-header">SELAMAT!</div>
+                    <div class="victory-subheader">ANDA MENANG!</div>
+                    <div class="victory-text">
+                        Anda adalah seorang<br>
+                        pencinta lingkungan<br>
+                        sejati!
+                    </div>
+                    <a href="index.html" class="victory-button">Balik ke beranda</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        let currentScreen = 0;
+        let currentQuestion = 0;
+        const questions = [
+            { trash: '/img/plastic bottle.png', answer: 'red', name: 'botol plastik' },
+            { trash: '/img/battery.png', answer: 'blue', name: 'baterai' },
+            { trash: '/img/eggshells.png', answer: 'green', name: 'cangkang telur' },
+            { trash: '/img/food waste.png', answer: 'green', name: 'sampah makanan' },
+            { trash: '/img/glass shards.png', answer: 'blue', name: 'pecahan kaca' }
+        ];
+        function nextScreen() {
+            if (currentScreen < 4) {
+                currentScreen++;
+                showScreen(currentScreen);
+            }
+        }
+        function prevScreen() {
+            if (currentScreen > 0 && currentScreen < 5) {
+                currentScreen--;
+                showScreen(currentScreen);
+            }
+        }
+        function showScreen(index) {
+            document.querySelectorAll('.screen').forEach(screen => {
+                screen.classList.remove('active');
+            });
+            
+            document.getElementById(`screen-${index}`).classList.add('active');
+            currentScreen = index;
+        }
+        function startGame() {
+            currentQuestion = 0;
+            loadQuestion();
+            showScreen(5);
+        }
+        function loadQuestion() {
+            const trashImg = document.getElementById('current-trash');
+            const currentQ = questions[currentQuestion];
+
+            trashImg.src = currentQ.trash;
+            trashImg.alt = currentQ.name;
+        }
+        function checkAnswer(binColor) {
+            const currentQ = questions[currentQuestion];
+            const correctAnswer = currentQ.answer;
+            
+            if (binColor === correctAnswer) {
+                showScreen(6);
+            } else {
+                showScreen(7);
+            }
+        }
+        function nextQuestion() {
+            currentQuestion++;
+            
+            if (currentQuestion < questions.length) {
+                loadQuestion();
+                showScreen(5);
+            } else {
+                showScreen(8);
+            }
+        }
+        function tryAgain() {
+            showScreen(5);
+        }
+        window.addEventListener('wheel', function(e) {
+            e.preventDefault();
+        }, { passive: false });
+        window.addEventListener('touchmove', function(e) {
+            e.preventDefault();
+        }, { passive: false });
+        window.addEventListener('keydown', function(e) {
+            if([32, 33, 34, 35, 36, 37, 38, 39, 40].indexOf(e.keyCode) > -1) {
+                e.preventDefault();
+            }
+        }, false);
+    </script>
+</body>
+</html>

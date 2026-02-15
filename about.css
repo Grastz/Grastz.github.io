@@ -1,0 +1,225 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            background-color: #4a3f3f;
+            color: #333;
+        }
+        nav {
+            background-color: #4a3f3f;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            height: 70px;
+        }
+        .nav-left a {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+        .nav-left a:hover {
+            opacity: 0.8;
+        }
+        .nav-right {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        .logo-small {
+            height: 35px;
+            width: auto;
+        }
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 400;
+            transition: opacity 0.3s;
+        }
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+        .main-content {
+            margin-top: 70px;
+        }
+        .hero-section {
+            background-image: url('/img/bg.jpeg');
+            background-size: cover;
+            background-position: center;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 40px;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        .hero-logo {
+            height: 150px;
+            width: auto;
+        }
+        .hero-title {
+            color: white;
+            font-size: 3.5rem;
+            font-weight: 600;
+            line-height: 1.2;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+        .hero-title .leaf {
+            color: #7a9b6a;
+            display: inline-block;
+        }
+        .about-section {
+            background-color: #4a3f3f;
+            padding: 30px 40px;
+        }
+
+        .about-header {
+            background-color: #7a9b6a;
+            color: white;
+            padding: 15px 40px;
+            font-size: 2rem;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .vision-mission-container {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 30px;
+            align-items: stretch;
+        }
+        .vision-box, .mission-box {
+            flex: 1 1 0;
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+        }
+        .vision-title, .mission-title {
+            color: #6b8e5e;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: 8px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            text-align: center;
+        }
+        .vision-text, .mission-text {
+            color: #333;
+            background-color: #e8e8e8;
+            padding: 25px;
+            border-radius: 10px;
+            line-height: 1.8;
+            font-size: 0.95rem;
+            flex: 1;
+            display: flex;
+            align-items: flex-start;
+        }
+        .vision-text p {
+            margin: 0;
+            width: 100%;
+        }
+        .mission-text ol {
+            margin: 0;
+            padding-left: 20px;
+            width: 100%;
+        }
+        .mission-text li {
+            margin-bottom: 10px;
+        }
+        .mission-text li:last-child {
+            margin-bottom: 0;
+        }
+        .back-button-container {
+            text-align: center;
+            padding-bottom: 30px;
+        }
+        .back-button {
+            display: inline-block;
+            background-color: #7a9b6a;
+            color: white;
+            padding: 15px 60px;
+            font-size: 2rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: background-color 0.3s, transform 0.3s;
+            border: 3px solid white;
+        }
+        .back-button:hover {
+            background-color: #6b8e5e;
+            transform: scale(1.05);
+        }
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+                padding: 10px 20px;
+                height: auto;
+            }
+            .nav-links {
+                gap: 15px;
+            }
+            .hero-section {
+                min-height: 250px;
+                padding: 20px;
+            }
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-logo {
+                height: 100px;
+            }
+            .hero-title {
+                font-size: 2rem;
+            }
+            .about-header {
+                font-size: 1.5rem;
+                padding: 12px 20px;
+            }
+            .vision-mission-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .vision-box, .mission-box {
+                width: 100%;
+            }
+            .vision-title, .mission-title {
+                font-size: 1.8rem;
+            }
+            .back-button {
+                font-size: 1.5rem;
+                padding: 12px 40px;
+            }
+        }

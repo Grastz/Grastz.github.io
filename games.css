@@ -1,0 +1,600 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            overflow: hidden;
+            height: 100vh;
+        }
+        nav {
+            background-color: #4a3f3f;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            height: 70px;
+        }
+        .nav-left a {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+        .nav-left a:hover {
+            opacity: 0.8;
+        }
+        .nav-right {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        .logo-small {
+            height: 35px;
+            width: auto;
+        }
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 400;
+            transition: opacity 0.3s;
+        }
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+        .main-container {
+            position: fixed;
+            top: 70px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            overflow: hidden;
+        }
+        .screen {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.6s ease-in-out, visibility 0.6s;
+        }
+        .screen.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        .game-main {
+            background-color: #e8e8e8;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .game-header {
+            background-color: #f0f0f0;
+            padding: 30px 40px;
+            text-align: center;
+        }
+        .game-title {
+            color: #6b8e5e;
+            font-size: 2rem;
+            font-weight: 600;
+        }
+        .game-subtitle {
+            background-color: #4a3f3f;
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            text-align: center;
+            letter-spacing: 8px;
+        }
+        .game-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            gap: 20px;
+        }
+        .trash-items {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .trash-item {
+            height: 80px;
+            width: auto;
+            object-fit: contain;
+        }
+        .game-instruction {
+            background-color: #7a9b6a;
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            font-weight: 600;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .bins-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+        .bin {
+            height: 120px;
+            width: auto;
+            object-fit: contain;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .bin:hover {
+            transform: scale(1.1);
+        }
+        .start-button {
+            background-color: #7a9b6a;
+            color: white;
+            padding: 15px 60px;
+            font-size: 2rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+            margin-top: 20px;
+        }
+        .start-button:hover {
+            background-color: #6b8e5e;
+            transform: scale(1.05);
+        }
+        .tutorial-screen {
+            background-color: #e8e8e8;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .tutorial-header {
+            background-color: #f0f0f0;
+            padding: 20px 40px;
+            text-align: center;
+        }
+        .tutorial-title {
+            color: #6b8e5e;
+            font-size: 1.8rem;
+            font-weight: 600;
+        }
+        .tutorial-subtitle {
+            background-color: #4a3f3f;
+            color: white;
+            padding: 12px 40px;
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-align: center;
+            letter-spacing: 8px;
+        }
+        .tutorial-content {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            padding: 40px;
+            gap: 40px;
+            position: relative;
+        }
+        .tutorial-bin-section {
+            flex: 0 0 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .bin-circle {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .bin-circle.red {
+            background-color: #8b4444;
+        }
+        .bin-circle.blue {
+            background-color: #4a7c8b;
+        }
+        .bin-circle.green {
+            background-color: #5a8b5a;
+        }
+        .tutorial-bin {
+            height: 180px;
+            width: auto;
+        }
+        .bin-label {
+            background-color: rgba(255,255,255,0.3);
+            color: white;
+            padding: 10px 30px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 6px;
+            border-radius: 5px;
+        }
+        .tutorial-info {
+            flex: 1;
+            background-color: #7a9b6a;
+            padding: 30px;
+            border-radius: 10px;
+            color: white;
+        }
+        .tutorial-info-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 6px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+        .tutorial-info-text {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+        .nav-arrow {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+            z-index: 10;
+            border: none;
+            font-size: 24px;
+            color: #666;
+        }
+        .nav-arrow:hover {
+            transform: scale(1.1);
+        }
+        .nav-arrow.prev {
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        .nav-arrow.next {
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        .nav-arrow.prev:hover {
+            transform: translateY(-50%) scale(1.1);
+        }
+        .nav-arrow.next:hover {
+            transform: translateY(-50%) scale(1.1);
+        }
+        .final-screen {
+            background-color: #e8e8e8;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .final-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            gap: 20px;
+        }
+        .play-button {
+            background-color: #7a9b6a;
+            color: white;
+            padding: 15px 60px;
+            font-size: 2rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+            margin-top: 20px;
+        }
+        .play-button:hover {
+            background-color: #6b8e5e;
+            transform: scale(1.05);
+        }
+        .game-play-screen {
+            background-color: #e8e8e8;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .game-play-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            gap: 30px;
+        }
+        .trash-question {
+            height: 150px;
+            width: auto;
+            object-fit: contain;
+            animation: float 2s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .question-text {
+            color: #6b8e5e;
+            font-size: 2rem;
+            font-weight: 600;
+            text-align: center;
+        }
+        .game-bins {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+        .game-bin {
+            height: 150px;
+            width: auto;
+            object-fit: contain;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .game-bin:hover {
+            transform: scale(1.1);
+        }
+        .back-button {
+            background-color: #7a9b6a;
+            color: white;
+            padding: 15px 60px;
+            font-size: 2rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .back-button:hover {
+            background-color: #6b8e5e;
+            transform: scale(1.05);
+        }
+        .result-screen {
+            background-color: #e8e8e8;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .result-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            gap: 30px;
+        }
+        .result-text {
+            font-size: 2.5rem;
+            font-weight: 600;
+            text-align: center;
+        }
+        .result-text.correct {
+            color: #6b8e5e;
+        }
+        .result-text.wrong {
+            color: #8b6b6b;
+        }
+        .result-bins {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+        .result-bin {
+            height: 150px;
+            width: auto;
+            object-fit: contain;
+        }
+        .result-button {
+            background-color: #7a9b6a;
+            color: white;
+            padding: 15px 60px;
+            font-size: 2rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+            margin-top: 20px;
+        }
+        .result-button:hover {
+            background-color: #6b8e5e;
+            transform: scale(1.05);
+        }
+        .victory-screen {
+            background-image: url('/img/bg.jpeg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .victory-overlay {
+            position: absolute;
+            top: 70px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+        .victory-content {
+            position: relative;
+            z-index: 1;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            gap: 30px;
+        }
+        .victory-header {
+            color: white;
+            font-size: 4rem;
+            font-weight: 700;
+            text-align: center;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+            letter-spacing: 8px;
+        }
+        .victory-subheader {
+            background-color: #4a3f3f;
+            color: white;
+            padding: 15px 60px;
+            font-size: 2rem;
+            font-weight: 600;
+            text-align: center;
+            letter-spacing: 10px;
+            width: 100%;
+        }
+        .victory-text {
+            color: white;
+            font-size: 2.5rem;
+            font-weight: 600;
+            text-align: center;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+            line-height: 1.4;
+        }
+        .victory-button {
+            background-color: rgba(123, 139, 106, 0.9);
+            color: white;
+            padding: 15px 60px;
+            font-size: 2rem;
+            font-weight: 600;
+            border: 3px solid white;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .victory-button:hover {
+            background-color: rgba(107, 142, 94, 0.9);
+            transform: scale(1.05);
+        }
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+                padding: 10px 20px;
+                height: auto;
+            }
+            .nav-links {
+                gap: 15px;
+            }
+            .game-title, .tutorial-title {
+                font-size: 1.3rem;
+            }
+            .game-subtitle, .tutorial-subtitle {
+                font-size: 1.1rem;
+                letter-spacing: 4px;
+            }
+            .trash-items {
+                gap: 15px;
+            }
+            .trash-item {
+                height: 50px;
+            }
+            .game-instruction {
+                font-size: 1rem;
+                padding: 10px 20px;
+            }
+            .bins-container {
+                gap: 20px;
+            }
+            .bin {
+                height: 80px;
+            }
+            .start-button, .play-button, .back-button, .result-button, .victory-button {
+                font-size: 1.3rem;
+                padding: 12px 40px;
+            }
+            .tutorial-content {
+                flex-direction: column;
+                padding: 20px;
+            }
+            .tutorial-bin-section {
+                flex: 0 0 auto;
+            }
+            .bin-circle {
+                width: 150px;
+                height: 150px;
+            }
+            .tutorial-bin {
+                height: 100px;
+            }
+            .bin-label {
+                font-size: 1rem;
+            }
+            .tutorial-info-title {
+                font-size: 1.2rem;
+            }
+            .tutorial-info-text {
+                font-size: 0.9rem;
+            }
+            .nav-arrow {
+                width: 40px;
+                height: 40px;
+                font-size: 18px;
+            }
+            .trash-question {
+                height: 100px;
+            }
+            .question-text {
+                font-size: 1.3rem;
+            }
+            .game-bin, .result-bin {
+                height: 100px;
+            }
+            .game-bins, .result-bins {
+                gap: 30px;
+            }
+            .result-text {
+                font-size: 1.8rem;
+            }
+            .victory-header {
+                font-size: 2.5rem;
+            }
+            .victory-subheader {
+                font-size: 1.3rem;
+                padding: 10px 20px;
+            }
+            .victory-text {
+                font-size: 1.5rem;
+            }
+        }
